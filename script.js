@@ -1,0 +1,1 @@
+alert("Welcome to Layan Alotaibi's CV Website!");
